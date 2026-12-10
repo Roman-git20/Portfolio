@@ -1,6 +1,6 @@
 # Портфолио
 
-Электронные таблицы в виде десктопного приложения на Qt C++. Базовый функционал: применение операций, коллекция таблиц, обработка коллекции и нативный интерфейс.
+Электронные таблицы в виде десктопного приложения на Qt C++ с использованием ООП. Базовый функционал: применение операций, коллекция таблиц, обработка коллекции и нативный интерфейс.
 <a href="https://github.com/Roman-git20/ETable">ETable на GitHub</a>
 
 Приложение для сравнения алгоритмов сортировки на C++ с использованием Qt. В этой версии есть быстрая сортировка, сортировка слиянием и сортировка выбором.
@@ -21,7 +21,7 @@
 ---
 
 # Portfolio
-Spreadsheets in the form of a desktop application built with Qt C++. Basic functionality: applying operations, table collection, collection processing, and a native interface.
+Spreadsheets in the form of a desktop application built with Qt C++ using OOP. Basic functionality: applying operations, table collection, collection processing, and a native interface.
 <a href="https://github.com/Roman-git20/ETable">ETable on GitHub</a>
 
 Application for comparing sorting algorithms in C++ using Qt. There are Quick, Merge and Select sorts in this version.
